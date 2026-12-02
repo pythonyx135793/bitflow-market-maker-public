@@ -29,7 +29,7 @@ const resolveEnvFile = (): string => {
 };
 
 const ENV_FILE = resolveEnvFile();
-dotenvConfig({ path: ENV_FILE });
+dotenvConfig({ path: ENV_FILE, quiet: true });
 
 export type ExecutionMode = 'dry_run' | 'live';
 export type PostConditionModeName = 'allow' | 'deny';
