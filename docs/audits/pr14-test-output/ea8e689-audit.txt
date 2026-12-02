@@ -1,0 +1,354 @@
+commit ea8e6895fa8d88f4e21ea78dc51cdebbc79e66ee fix: name the BFF host and cause on fetch failures; refresh audited deps (#13)
+
+ RUN  v4.1.12 /workspace/yolo/work/aibtc-bitflow/old
+
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] mid-bump broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] mid-bump still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":40,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] mid-bump replace-by-fee resubmit failed error=\"broadcast failed: ConflictingNonceInMempool\"; re-checking prior txs"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] race broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] race still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] race still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] race still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-outage broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-outage still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":40,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-outage replace-by-fee resubmit failed error=\"broadcast failed: ConflictingNonceInMempool\"; re-checking prior txs"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-dead broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-dead still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":40,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-dead replace-by-fee resubmit failed error=\"broadcast failed: ConflictingNonceInMempool\"; re-checking prior txs"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] skew broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] skew still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] skew-neg broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] skew-neg still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] cap broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.06"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] cap still pending; replace-by-fee attempt 1 new_fee=0.09"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] cap still pending; replace-by-fee attempt 2 new_fee=0.1"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] terminal broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] terminal still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-slow broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-slow still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-slow still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-slow still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-fits broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-fits still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-fits still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018646,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-fits still pending; replace-by-fee attempt 3 new_fee=0.15"}
+stdout | test/feeBumpDeadline.audit.test.ts
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+
+ ❯ test/feeBumpDeadline.audit.test.ts (18 tests | 18 failed) 275ms
+     × every one of the 4 signatures carries sign time + TTL; nothing else changes 31ms
+     × a bump that mines in time succeeds instead of aborting with u5009 14ms
+     × every one of the 4 signatures carries sign time + TTL; nothing else changes 18ms
+     × a bump that mines in time succeeds instead of aborting with u5009 12ms
+     × every one of the 4 signatures carries sign time + TTL; nothing else changes 18ms
+     × a bump that mines in time succeeds instead of aborting with u5009 13ms
+     × every one of the 4 signatures carries sign time + TTL; nothing else changes 22ms
+     × a bump that mines in time succeeds instead of aborting with u5009 16ms
+     × original confirms while bump 1 is in flight: resubmit is rejected, original reported once 9ms
+     × bump 1 reaches the mempool before the original is included: original dropped, no double outcome 17ms
+     × status lookups failing past the window: needless bump is rejected, re-check reports the original once 8ms
+     × GAP: a status API outage over the whole window turns a confirmed original into rbf_resubmit_failed 8ms
+     × clock skew: chain ahead of the host shortens every window; a 90s inclusion aborts with 60s skew 9ms
+     × clock skew: host ahead of the chain only lengthens the window; same inclusion succeeds 10ms
+     × fee cap exhaustion stops at the cap with timeout_max_fee, never above it 19ms
+     × no signature happens after a terminal outcome 12ms
+     × GAP: when inclusion takes longer than TTL, every broadcast expires before it mines 18ms
+     × the same large withdrawal succeeds when inclusion fits inside TTL 19ms
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 18 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > add-liquidity: original + three fee bumps on a simulated clock > every one of the 4 signatures carries sign time + TTL; nothing else changes
+ FAIL  test/feeBumpDeadline.audit.test.ts > swap: original + three fee bumps on a simulated clock > every one of the 4 signatures carries sign time + TTL; nothing else changes
+ FAIL  test/feeBumpDeadline.audit.test.ts > withdraw-small: original + three fee bumps on a simulated clock > every one of the 4 signatures carries sign time + TTL; nothing else changes
+ FAIL  test/feeBumpDeadline.audit.test.ts > withdraw-large: original + three fee bumps on a simulated clock > every one of the 4 signatures carries sign time + TTL; nothing else changes
+AssertionError: expected 1796212920 to be 1796213040 // Object.is equality
+
+- Expected
++ Received
+
+- 1796213040
++ 1796212920
+
+ ❯ expectSignInvariants test/feeBumpDeadline.audit.test.ts:205:36
+    203|   for (const s of signs) {
+    204|     // deadline = sign time + configured TTL, for the original and eve…
+    205|     expect(sim.deadlineOf(s.args)).toBe(Math.floor(s.atMs / 1000) + CO…
+       |                                    ^
+    206|     // nonce, amounts, slippage bounds, post-conditions and mode never…
+    207|     expect(s.nonce).toBe(String(NONCE));
+ ❯ test/feeBumpDeadline.audit.test.ts:259:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > add-liquidity: original + three fee bumps on a simulated clock > a bump that mines in time succeeds instead of aborting with u5009
+ FAIL  test/feeBumpDeadline.audit.test.ts > swap: original + three fee bumps on a simulated clock > a bump that mines in time succeeds instead of aborting with u5009
+ FAIL  test/feeBumpDeadline.audit.test.ts > withdraw-small: original + three fee bumps on a simulated clock > a bump that mines in time succeeds instead of aborting with u5009
+ FAIL  test/feeBumpDeadline.audit.test.ts > withdraw-large: original + three fee bumps on a simulated clock > a bump that mines in time succeeds instead of aborting with u5009
+AssertionError: expected { ok: false, …(4) } to match object { ok: true, status: 'success', …(2) }
+(1 matching property omitted from actual)
+
+- Expected
++ Received
+
+  {
+    "bumps": 2,
+-   "ok": true,
+-   "status": "success",
++   "ok": false,
++   "status": "abort_by_response",
+    "txId": "0x0000000000000000000000000000000000000000000000000000000000000003",
+  }
+
+ ❯ test/feeBumpDeadline.audit.test.ts:268:17
+    266|     const { call, submit } = scenario(kind);
+    267|     const res = await submitWithConfirmation(submit, BASE_FEE, kind);
+    268|     expect(res).toMatchObject({ ok: true, status: 'success', bumps: 2,…
+       |                 ^
+    269|     expect(sim.state.signs).toHaveLength(3);
+    270|     expectSignInvariants(call);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > edge cases (add-liquidity path unless noted) > original confirms while bump 1 is in flight: resubmit is rejected, original reported once
+AssertionError: expected 1796212920 to be 1796213040 // Object.is equality
+
+- Expected
++ Received
+
+- 1796213040
++ 1796212920
+
+ ❯ expectSignInvariants test/feeBumpDeadline.audit.test.ts:205:36
+    203|   for (const s of signs) {
+    204|     // deadline = sign time + configured TTL, for the original and eve…
+    205|     expect(sim.deadlineOf(s.args)).toBe(Math.floor(s.atMs / 1000) + CO…
+       |                                    ^
+    206|     // nonce, amounts, slippage bounds, post-conditions and mode never…
+    207|     expect(s.nonce).toBe(String(NONCE));
+ ❯ test/feeBumpDeadline.audit.test.ts:286:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > edge cases (add-liquidity path unless noted) > bump 1 reaches the mempool before the original is included: original dropped, no double outcome
+AssertionError: expected 1796212920 to be 1796213040 // Object.is equality
+
+- Expected
++ Received
+
+- 1796213040
++ 1796212920
+
+ ❯ expectSignInvariants test/feeBumpDeadline.audit.test.ts:205:36
+    203|   for (const s of signs) {
+    204|     // deadline = sign time + configured TTL, for the original and eve…
+    205|     expect(sim.deadlineOf(s.args)).toBe(Math.floor(s.atMs / 1000) + CO…
+       |                                    ^
+    206|     // nonce, amounts, slippage bounds, post-conditions and mode never…
+    207|     expect(s.nonce).toBe(String(NONCE));
+ ❯ test/feeBumpDeadline.audit.test.ts:298:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > edge cases (add-liquidity path unless noted) > status lookups failing past the window: needless bump is rejected, re-check reports the original once
+AssertionError: expected 1796212920 to be 1796213040 // Object.is equality
+
+- Expected
++ Received
+
+- 1796213040
++ 1796212920
+
+ ❯ expectSignInvariants test/feeBumpDeadline.audit.test.ts:205:36
+    203|   for (const s of signs) {
+    204|     // deadline = sign time + configured TTL, for the original and eve…
+    205|     expect(sim.deadlineOf(s.args)).toBe(Math.floor(s.atMs / 1000) + CO…
+       |                                    ^
+    206|     // nonce, amounts, slippage bounds, post-conditions and mode never…
+    207|     expect(s.nonce).toBe(String(NONCE));
+ ❯ test/feeBumpDeadline.audit.test.ts:312:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > edge cases (add-liquidity path unless noted) > GAP: a status API outage over the whole window turns a confirmed original into rbf_resubmit_failed
+AssertionError: expected 1796212920 to be 1796213040 // Object.is equality
+
+- Expected
++ Received
+
+- 1796213040
++ 1796212920
+
+ ❯ expectSignInvariants test/feeBumpDeadline.audit.test.ts:205:36
+    203|   for (const s of signs) {
+    204|     // deadline = sign time + configured TTL, for the original and eve…
+    205|     expect(sim.deadlineOf(s.args)).toBe(Math.floor(s.atMs / 1000) + CO…
+       |                                    ^
+    206|     // nonce, amounts, slippage bounds, post-conditions and mode never…
+    207|     expect(s.nonce).toBe(String(NONCE));
+ ❯ test/feeBumpDeadline.audit.test.ts:322:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > edge cases (add-liquidity path unless noted) > clock skew: chain ahead of the host shortens every window; a 90s inclusion aborts with 60s skew
+AssertionError: expected 1796212920 to be 1796213040 // Object.is equality
+
+- Expected
++ Received
+
+- 1796213040
++ 1796212920
+
+ ❯ expectSignInvariants test/feeBumpDeadline.audit.test.ts:205:36
+    203|   for (const s of signs) {
+    204|     // deadline = sign time + configured TTL, for the original and eve…
+    205|     expect(sim.deadlineOf(s.args)).toBe(Math.floor(s.atMs / 1000) + CO…
+       |                                    ^
+    206|     // nonce, amounts, slippage bounds, post-conditions and mode never…
+    207|     expect(s.nonce).toBe(String(NONCE));
+ ❯ test/feeBumpDeadline.audit.test.ts:331:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > edge cases (add-liquidity path unless noted) > clock skew: host ahead of the chain only lengthens the window; same inclusion succeeds
+AssertionError: expected { ok: false, …(4) } to match object { ok: true, status: 'success', …(1) }
+(2 matching properties omitted from actual)
+
+- Expected
++ Received
+
+  {
+    "bumps": 1,
+-   "ok": true,
+-   "status": "success",
++   "ok": false,
++   "status": "abort_by_response",
+  }
+
+ ❯ test/feeBumpDeadline.audit.test.ts:339:17
+    337|     const { call, submit } = scenario('swap');
+    338|     const res = await submitWithConfirmation(submit, BASE_FEE, 'skew-n…
+    339|     expect(res).toMatchObject({ ok: true, status: 'success', bumps: 1 …
+       |                 ^
+    340|     expectSignInvariants(call);
+    341|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > edge cases (add-liquidity path unless noted) > fee cap exhaustion stops at the cap with timeout_max_fee, never above it
+AssertionError: expected 1796212920 to be 1796213040 // Object.is equality
+
+- Expected
++ Received
+
+- 1796213040
++ 1796212920
+
+ ❯ expectSignInvariants test/feeBumpDeadline.audit.test.ts:205:36
+    203|   for (const s of signs) {
+    204|     // deadline = sign time + configured TTL, for the original and eve…
+    205|     expect(sim.deadlineOf(s.args)).toBe(Math.floor(s.atMs / 1000) + CO…
+       |                                    ^
+    206|     // nonce, amounts, slippage bounds, post-conditions and mode never…
+    207|     expect(s.nonce).toBe(String(NONCE));
+ ❯ test/feeBumpDeadline.audit.test.ts:349:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > edge cases (add-liquidity path unless noted) > no signature happens after a terminal outcome
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ test/feeBumpDeadline.audit.test.ts:359:20
+    357|     vi.setSystemTime(Date.now() + 600_000);
+    358|     sim.settle(Date.now());
+    359|     expect(res.ok).toBe(true);
+       |                    ^
+    360|     expect(sim.state.signs.length).toBe(signed);
+    361|     expect(sim.state.txs.filter((t) => t.status === 'success')).toHave…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > large withdrawal: does the problem recur after the fix, and why > GAP: when inclusion takes longer than TTL, every broadcast expires before it mines
+AssertionError: expected 1796212920 to be 1796213040 // Object.is equality
+
+- Expected
++ Received
+
+- 1796213040
++ 1796212920
+
+ ❯ expectSignInvariants test/feeBumpDeadline.audit.test.ts:205:36
+    203|   for (const s of signs) {
+    204|     // deadline = sign time + configured TTL, for the original and eve…
+    205|     expect(sim.deadlineOf(s.args)).toBe(Math.floor(s.atMs / 1000) + CO…
+       |                                    ^
+    206|     // nonce, amounts, slippage bounds, post-conditions and mode never…
+    207|     expect(s.nonce).toBe(String(NONCE));
+ ❯ test/feeBumpDeadline.audit.test.ts:388:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/18]⎯
+
+ FAIL  test/feeBumpDeadline.audit.test.ts > large withdrawal: does the problem recur after the fix, and why > the same large withdrawal succeeds when inclusion fits inside TTL
+AssertionError: expected { ok: false, …(4) } to match object { ok: true, status: 'success', …(1) }
+(2 matching properties omitted from actual)
+
+- Expected
++ Received
+
+  {
+    "bumps": 3,
+-   "ok": true,
+-   "status": "success",
++   "ok": false,
++   "status": "abort_by_response",
+  }
+
+ ❯ test/feeBumpDeadline.audit.test.ts:395:17
+    393|     const { call, submit } = scenario('withdraw-large');
+    394|     const res = await submitWithConfirmation(submit, BASE_FEE, 'large-…
+    395|     expect(res).toMatchObject({ ok: true, status: 'success', bumps: 3 …
+       |                 ^
+    396|     expectSignInvariants(call);
+    397|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/18]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  18 failed (18)
+   Start at  01:16:08
+   Duration  646ms (transform 139ms, setup 0ms, import 247ms, tests 275ms, environment 0ms)
+

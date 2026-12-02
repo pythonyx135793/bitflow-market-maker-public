@@ -1,0 +1,68 @@
+commit a447820d9a484768650f65116fc4d59f0912b7a5 ci: run tests, typecheck and builds on pull requests (#18)
+
+ RUN  v4.1.12 /workspace/yolo/work/aibtc-bitflow/repo
+
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] add-liquidity still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] swap still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-small still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] withdraw-large still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] mid-bump broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] mid-bump still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":40,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] mid-bump replace-by-fee resubmit failed error=\"broadcast failed: ConflictingNonceInMempool\"; re-checking prior txs"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] race broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] race still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] race still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] race still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-outage broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-outage still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":40,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-outage replace-by-fee resubmit failed error=\"broadcast failed: ConflictingNonceInMempool\"; re-checking prior txs"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-dead broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-dead still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":40,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] lookup-dead replace-by-fee resubmit failed error=\"broadcast failed: ConflictingNonceInMempool\"; re-checking prior txs"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] skew broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] skew still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] skew-neg broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] skew-neg still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] cap broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.06"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] cap still pending; replace-by-fee attempt 1 new_fee=0.09"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] cap still pending; replace-by-fee attempt 2 new_fee=0.1"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] terminal broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] terminal still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-slow broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-slow still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-slow still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-slow still pending; replace-by-fee attempt 3 new_fee=0.15"}
+{"level":30,"time":1796212800000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-fits broadcast tx=0x0000000000000000000000000000000000000000000000000000000000000001 fee=0.05"}
+{"level":30,"time":1796212920000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-fits still pending; replace-by-fee attempt 1 new_fee=0.075"}
+{"level":30,"time":1796213040000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-fits still pending; replace-by-fee attempt 2 new_fee=0.1125"}
+{"level":30,"time":1796213160000,"pid":3018724,"hostname":"grok-bot-vm-509392418","msg":"[wallet] large-fits still pending; replace-by-fee attempt 3 new_fee=0.15"}
+
+ Test Files  1 passed (1)
+      Tests  18 passed (18)
+   Start at  01:16:09
+   Duration  640ms (transform 154ms, setup 0ms, import 253ms, tests 276ms, environment 0ms)
+
