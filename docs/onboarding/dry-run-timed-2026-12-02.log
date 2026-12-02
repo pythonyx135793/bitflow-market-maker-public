@@ -1,0 +1,72 @@
+[00:18:34Z +0s] $ git clone -q https://github.com/BitflowFinance/bitflow-market-maker-public kit && git -C kit log -1 --oneline
+a447820 ci: run tests, typecheck and builds on pull requests (#18)
+  -> exit 0
+[00:18:38Z +4s] $ node --version; ls -a | grep -i env
+v24.22.1
+.env.example
+.env.sbtc.example
+.env.stx.example
+  -> exit 0
+[00:18:38Z +4s] $ npm install --no-audit --no-fund 2>&1 | tail -3
+npm warn install-scripts   esbuild@0.28.1 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+  -> exit 0
+[00:18:39Z +5s] $ timeout 90 npm run tick -- --pool sbtc 2>&1 | tail -25
+
+> bitflow-market-maker-public@0.1.0 tick
+> tsx src/index.ts --once --pool sbtc
+
+◇ injected env (0) from .env.sbtc // tip: ◈ encrypted .env [www.dotenvx.com]
+{"level":30,"time":1796170719972,"pid":3023666,"hostname":"grok-bot-vm-509392418","msg":"[index] starting environment=\"dev\" mode=\"dry_run\" pool=\"unset\" strategy=\"curve\" profile=\"sbtc\" env_file=\"/workspace/yolo/work/aibtc-bitflow/b-run/kit/.env.sbtc\" signer=\"unset\""}
+{"level":30,"time":1796170720915,"pid":3023666,"hostname":"grok-bot-vm-509392418","msg":"[index] BFF reachable url=\"https://bff.bitflowapis.finance/api\""}
+{"level":30,"time":1796170721985,"pid":3023666,"hostname":"grok-bot-vm-509392418","msg":"[index] token_meta resolved base=sbtc-token/8d quote=usdcx-token/6d"}
+{"level":30,"time":1796170721986,"pid":3023666,"hostname":"grok-bot-vm-509392418","msg":"[mm] tick_start id=1 mode=\"dry_run\" pool=\"\""}
+{"level":40,"time":1796170721986,"pid":3023666,"hostname":"grok-bot-vm-509392418","msg":"[mm] POOL_ID unset; nothing to do"}
+{"level":30,"time":1796170721986,"pid":3023666,"hostname":"grok-bot-vm-509392418","msg":"[mm] tick_end id=1 decision=\"no_data\" duration=\"0s\""}
+  -> exit 0
+[00:18:53Z +19s] $ cp .env.sbtc.example .env.sbtc && cp .env.stx.example .env.stx && grep -n 'SIGNER_ADDRESS\|EXECUTION_MODE\|POOL_ID' .env.sbtc .env.stx
+.env.sbtc:5:EXECUTION_MODE=dry_run
+.env.sbtc:9:POOL_ID=SM1FKXGNZJWSTWDWXQZJNF7B5TV5ZB235JTCXYXKD.dlmm-pool-sbtc-usdcx-v-1-bps-10
+.env.sbtc:14:SIGNER_ADDRESS=
+.env.stx:8:EXECUTION_MODE=dry_run
+.env.stx:13:POOL_ID=SM1FKXGNZJWSTWDWXQZJNF7B5TV5ZB235JTCXYXKD.dlmm-pool-stx-usdcx-v-1-bps-10
+.env.stx:18:SIGNER_ADDRESS=
+  -> exit 0
+[00:18:53Z +19s] $ timeout 120 npm run tick -- --pool sbtc 2>&1 | tail -30
+
+> bitflow-market-maker-public@0.1.0 tick
+> tsx src/index.ts --once --pool sbtc
+
+◇ injected env (30) from .env.sbtc // tip: ⌁ auth for agents [www.vestauth.com]
+[00:18:53.594] INFO: [index] starting environment="dev" mode="dry_run" pool="SM1FKXGNZJWSTWDWXQZJNF7B5TV5ZB235JTCXYXKD.dlmm-pool-sbtc-usdcx-v-1-bps-10" strategy="sbtc-usdcx-curve" profile="sbtc" env_file="/workspace/yolo/work/aibtc-bitflow/b-run/kit/.env.sbtc" signer="unset"
+[00:18:54.550] INFO: [index] BFF reachable url="https://bff.bitflowapis.finance/api"
+[00:18:55.605] INFO: [index] token_meta resolved base=sbtc-token/8d quote=usdcx-token/6d
+[00:18:55.605] INFO: [mm] tick_start id=1 mode="dry_run" pool="SM1FKXGNZJWSTWDWXQZJNF7B5TV5ZB235JTCXYXKD.dlmm-pool-sbtc-usdcx-v-1-bps-10"
+[00:18:57.078] INFO: [mm] active_bin id=403 bin_step=10 usdcx-token=2026.250281 sbtc-token=0.00061332 active_bin_price=600.781088
+[00:18:57.078] INFO: [mm] wallet usdcx-token=0 sbtc-token=0 owned_bins=0
+[00:18:57.078] INFO: [mm] conversion=swap_only (rebalance via pool swaps)
+[00:18:57.078] INFO: [mm] ref price=59759.00 age_ms=0 vol=0.00000 f=0.000 (f*=0.38 soft=0.52 hard=0.67) bid_frac=1.50 width=6 size=0.45 active_bin=403 active_price=600.781088 ref_price_micro=597.590000 d_bps=53 active_imbalance_bps=9645 our_skew_bps=0
+[00:18:57.078] INFO: [mm] inventory f=0.000 < f*=0.38; cash-heavy, leaning bids (bid_frac=1.50) to re-accumulate V passively (M6)
+[00:18:57.078] INFO: [mm] DECISION=rebalance type=reposition reposition: initial deploy (no liquidity); rebuild curve on active bin 403
+[00:18:57.079] INFO: [plan] plan type=reposition target_bin=403 steps=1 reason="reposition: initial deploy (no liquidity); rebuild curve on active bin 403"
+[00:18:57.079] INFO: [plan] step 1/1 add_shaped_liquidity offsets=[-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6] size_fraction=0.45 bid_fraction=1.5 estimated=true -- deploy 13-bin curve (half_width=6 decay=0.6 size=0.45 bid_frac=1.50) centered on active bin 403
+[00:18:57.079] INFO: [mm] dry_run: plan logged, no transactions sent
+[00:18:57.079] INFO: [mm] tick_end id=1 decision="rebalance" duration="1.47s"
+  -> exit 0
+[00:19:08Z +34s] $ timeout 120 npm run tick -- --pool stx 2>&1 | tail -30
+[00:19:09.422] INFO: [index] starting environment="dev" mode="dry_run" pool="SM1FKXGNZJWSTWDWXQZJNF7B5TV5ZB235JTCXYXKD.dlmm-pool-stx-usdcx-v-1-bps-10" strategy="stx-usdcx-curve" profile="stx" env_file="/workspace/yolo/work/aibtc-bitflow/b-run/kit/.env.stx" signer="unset"
+[00:19:10.214] INFO: [index] BFF reachable url="https://bff.bitflowapis.finance/api"
+[00:19:11.351] INFO: [index] token_meta resolved base=stx/6d quote=usdcx-token/6d
+[00:19:11.352] INFO: [mm] tick_start id=1 mode="dry_run" pool="SM1FKXGNZJWSTWDWXQZJNF7B5TV5ZB235JTCXYXKD.dlmm-pool-stx-usdcx-v-1-bps-10"
+[00:19:12.495] INFO: [mm] active_bin id=472 bin_step=10 usdcx-token=570.120024 stx=18377.349033 active_bin_price=0.267022
+[00:19:12.495] INFO: [mm] wallet usdcx-token=0 stx=0 owned_bins=0
+[00:19:12.495] INFO: [mm] conversion=swap_only (rebalance via pool swaps)
+[00:19:12.495] INFO: [mm] ref price=0.27 age_ms=0 vol=0.00000 f=0.000 (f*=0.38 soft=0.52 hard=0.67) bid_frac=1.50 width=13 size=0.35 active_bin=472 active_price=0.267022 ref_price_micro=0.265797 d_bps=46 active_imbalance_bps=7910 our_skew_bps=0
+[00:19:12.495] INFO: [mm] inventory f=0.000 < f*=0.38; cash-heavy, leaning bids (bid_frac=1.50) to re-accumulate V passively (M6)
+[00:19:12.495] INFO: [mm] DECISION=rebalance type=reposition reposition: initial deploy (no liquidity); rebuild curve on active bin 472
+[00:19:12.496] INFO: [plan] plan type=reposition target_bin=472 steps=1 reason="reposition: initial deploy (no liquidity); rebuild curve on active bin 472"
+[00:19:12.496] INFO: [plan] step 1/1 add_shaped_liquidity offsets=[-13,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8,9,10,11,12,13] size_fraction=0.35 bid_fraction=1.5 estimated=true -- deploy 27-bin curve (half_width=13 decay=0.6 size=0.35 bid_frac=1.50) centered on active bin 472
+[00:19:12.496] INFO: [mm] dry_run: plan logged, no transactions sent
+[00:19:12.496] INFO: [mm] tick_end id=1 decision="rebalance" duration="1.14s"
+  -> exit 0
